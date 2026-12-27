@@ -1,1 +1,1 @@
-
+Looking back through this - I do not think the application is salvageable. Poorly defined module boundaries, mixing object types just to use library-specific functions, lots of dead or otherwise redundant code, etc. Archiving, but will come back.
